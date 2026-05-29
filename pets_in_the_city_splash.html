@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pets in the City Pics — Vivian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #1a0408;
+      font-family: 'Inter', sans-serif;
+      color: #f5ede8;
+      min-height: 100vh;
+    }
+
+    /* HERO */
+    .hero {
+      background: #2d0912;
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+      border-bottom: 1px solid #5a1a26;
+    }
+
+    .logo-img {
+      width: 200px;
+      margin: 0 auto 1.5rem;
+      display: block;
+    }
+
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: #E6E3DB;
+      margin: 0 auto 1.5rem;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #E6E3DB;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 7vw, 3.4rem);
+      font-weight: 700;
+      color: #f5ede8;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      color: #d4c8c0;
+      font-weight: 300;
+      line-height: 1.6;
+      max-width: 420px;
+      margin: 0 auto 2rem;
+    }
+
+    /* DETAILS STRIP */
+    .details-strip {
+      background: #f5ede8;
+      color: #2d0912;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .detail-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .detail-item i {
+      font-size: 18px;
+      color: #7a1e30;
+    }
+
+    /* MAIN CONTENT */
+    .main {
+      padding: 2.5rem 2rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: #f5ede8;
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+
+    /* PERK CARDS */
+    .perks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .perk-card {
+      background: #2d0912;
+      border: 0.5px solid #5a1a26;
+      border-radius: 12px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+    }
+
+    .perk-icon {
+      font-size: 26px;
+      color: #E6E3DB;
+      margin-bottom: 0.5rem;
+    }
+
+    .perk-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #f5ede8;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.3rem;
+    }
+
+    .perk-desc {
+      font-size: 0.78rem;
+      color: #d4c8c0;
+      line-height: 1.4;
+    }
+
+    /* PET CONCIERGE */
+    .pet-concierge {
+      background: #2d0912;
+      border: 0.5px solid #5a1a26;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .concierge-icon {
+      font-size: 28px;
+      color: #E6E3DB;
+      flex-shrink: 0;
+    }
+
+    .concierge-text p {
+      font-size: 0.82rem;
+      color: #d4c8c0;
+      line-height: 1.5;
+    }
+
+    .concierge-text strong {
+      color: #f5ede8;
+      font-weight: 500;
+    }
+
+    /* SLOTS BADGE */
+    .slots-badge {
+      background: #7a1e30;
+      color: #f5ede8;
+      text-align: center;
+      border-radius: 8px;
+      padding: 0.75rem 1.25rem;
+      margin-bottom: 2rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .slots-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      display: block;
+    }
+
+    /* RSVP BUTTON */
+    .rsvp-btn {
+      display: block;
+      width: 100%;
+      background: #E6E3DB;
+      color: #1a0408;
+      text-align: center;
+      padding: 1rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: background 0.2s;
+    }
+
+    .rsvp-btn:hover {
+      background: #f0ede6;
+    }
+
+    .rsvp-btn i {
+      margin-right: 8px;
+      vertical-align: -2px;
+    }
+
+    /* CONTACT */
+    .contact {
+      border-top: 0.5px solid #5a1a26;
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 2rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: #d4c8c0;
+      text-decoration: none;
+    }
+
+    .contact-item i {
+      font-size: 16px;
+      color: #E6E3DB;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <img class="logo-img" src="Vivian_RGB_Primary_White.png" alt="Vivian logo" />
+    <div class="divider"></div>
+    <div class="eyebrow">You're cordially invited to</div>
+    <h1>Pets in the City Pics</h1>
+    <p class="tagline">A mini-photo session with your pet featuring the skyline.</p>
+  </div>
+
+  <div class="details-strip">
+    <div class="detail-item">
+      <i class="ti ti-calendar" aria-hidden="true"></i>
+      Sunday, May 31st
+    </div>
+    <div class="detail-item">
+      <i class="ti ti-clock" aria-hidden="true"></i>
+      1:00 PM – 3:00 PM
+    </div>
+    <div class="detail-item">
+      <i class="ti ti-map-pin" aria-hidden="true"></i>
+      Varsity Park · Level 10
+    </div>
+  </div>
+
+  <div class="main">
+    <h2 class="section-title">What's included</h2>
+
+    <div class="perks">
+      <div class="perk-card">
+        <div class="perk-icon"><i class="ti ti-photo" aria-hidden="true"></i></div>
+        <div class="perk-title">5 Digital Photos</div>
+        <div class="perk-desc">Professional shots delivered digitally</div>
+      </div>
+      <div class="perk-card">
+        <div class="perk-icon"><i class="ti ti-printer" aria-hidden="true"></i></div>
+        <div class="perk-title">1 Printed 8×10</div>
+        <div class="perk-desc">A keepsake print to take home</div>
+      </div>
+      <div class="perk-card">
+        <div class="perk-icon"><i class="ti ti-building-skyscraper" aria-hidden="true"></i></div>
+        <div class="perk-title">Skyline Backdrop</div>
+        <div class="perk-desc">Stunning city views as your backdrop</div>
+      </div>
+    </div>
+
+    <div class="pet-concierge">
+      <div class="concierge-icon"><i class="ti ti-paw" aria-hidden="true"></i></div>
+      <div class="concierge-text">
+        <p><strong>Pet Concierge on-site!</strong> Our resident Pet Concierge partner will be there to meet you and your furry family member.</p>
+      </div>
+    </div>
+
+    <div class="slots-badge">
+      <span class="slots-num">5</span>
+      Slots Available — Reserve Yours Now
+    </div>
+
+    <a class="rsvp-btn" href="https://forms.gle/sGYLAtyvQ762fZo57" target="_blank" rel="noopener">
+      <i class="ti ti-calendar-event" aria-hidden="true"></i>RSVP Now
+    </a>
+
+    <div class="contact">
+      <a class="contact-item" href="tel:7047278722">
+        <i class="ti ti-phone" aria-hidden="true"></i>
+        704-727-8722
+      </a>
+      <a class="contact-item" href="https://Vivianqbc.com" target="_blank" rel="noopener">
+        <i class="ti ti-world" aria-hidden="true"></i>
+        Vivianqbc.com
+      </a>
+      <a class="contact-item" href="mailto:Vivian@kairoi.com">
+        <i class="ti ti-mail" aria-hidden="true"></i>
+        Vivian@kairoi.com
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
